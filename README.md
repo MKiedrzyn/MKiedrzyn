@@ -1,49 +1,42 @@
-# 👋 Cześć! Jestem Michał
+# Hi, I'm Michał 👋
 
-Jestem testerem aplikacji webowych oraz mobilnych z doświadczeniem w automatyzacji oraz testach Android/iOS. Na co dzień zajmuję się zarówno testami manualnymi, jak i automatyzacją.
+**QA Automation Engineer · Playwright & TypeScript · Web, mobile and API testing**
 
-## 💼 Czym się zajmuję:
+[LinkedIn](https://www.linkedin.com/in/michal-kiedrzyn/) · [Email](mailto:michal.kiedrzyn@gmail.com) · Poland
 
-* 📱 Testowanie aplikacji webowych i mobilnych w środowiskach rzeczywistych i emulowanych (adb, simctl)
-* 🧪 Projektowanie i wykonywanie przypadków testowych
-* 🐛 Zgłaszanie, rejestrowanie i weryfikacja błędów (JIRA, TestRail, Xray)
-* 🔄 Testy regresyjne, smoke, akceptacyjne, eksploracyjne, funkcjonalne, niefunkcjonalne
-* 🤖 Automatyzacja testów z wykorzystaniem:
-  * `TestCafe`
-  * `Playwright`
-  * `Cypress`
-  * `Postman`
-  * `Newman`
-* ⚙️ Praca z  systemami kontroli wersji (Git, GitHub)
+I’ve spent 6+ years testing web and mobile applications. Across commercial projects, I maintain around **400 automated Playwright tests**. I also build tools for the people who run those tests, including a Chrome extension used by around 20 colleagues.
 
-## 🧠 Technologie i narzędzia:
+## Selected projects
 
-* TestCafe / Playwright / Cypress
-* Git / GitHub
-* Postman ([moja kolekcja](https://github.com/MKiedrzyn/postman-project)) / Charles Proxy
-* JIRA / TestRail / Confluence
-* Android Studio / Xcode
-* ADB / simctl / scrcpy
+| Project | What you can explore |
+| --- | --- |
+| [Chrome extension](https://github.com/MKiedrzyn/Cookie-SessionStorage-Adder) | I built this extension so teammates could apply predefined cookies and session storage values without editing them by hand in DevTools. |
+| [API tests in Postman](https://github.com/MKiedrzyn/postman-project) | A Reqres collection showing how I organize requests, use environment variables and check responses. |
+| [Android testing scripts](https://github.com/MKiedrzyn/adb-scripts) | Windows scripts that use ADB to capture screenshots and screen recordings for bug reports. |
+| [CatClicker](https://github.com/MKiedrzyn/CatClicker) | An Android app I built to practice mobile testing. Follow the [test plan](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/test-plan.md), [test cases](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/test-cases.md), [checklist](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/checklist.md) and [bug reports](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/bug-reports.md). |
 
-## 🛠️ Przykładowe projekty
+## How I test
 
-Na moim GitHubie znajdziesz repozytoria:
+I start with the flows where a failure would hurt users most, such as signing in or completing a payment. When a flow breaks, I compare what I see in the UI with the API response and the stored data to narrow down the cause.
 
-* [testowa kolekcja w Postman](https://github.com/MKiedrzyn/postman-project)
-* moją własną aplikację mobilną na Androida — [Cat Clicker](https://github.com/MKiedrzyn/CatClicker) — wykorzystywaną jako obiekt testów mobilnych.
-* [Testy manualne](https://github.com/MKiedrzyn/CatClicker/tree/master/tests/manual) w tym:
-  * [Plan testów](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/test-plan.md)
-  * [Przypadki testowe](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/test-cases.md)
-  * [Checklista testowa](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/checklist.md)
-  * [Zgłoszenie błędu](https://github.com/MKiedrzyn/CatClicker/blob/master/tests/manual/bug-reports.md)
-* [zestaw moich autorskich skryptów](https://github.com/MKiedrzyn/adb-scripts) `.bat` które automatyzują procesy testowania aplikacji mobilnych na urządzeniach z Androidem
-* [Wtyczka](https://github.com/MKiedrzyn/Cookie-SessionStorage-Adder) do chrome, którą stworzyłem dla swojej firmy i cieszy się popularnościa wśród ok 20 członków mojego działu 💪 
-*  projekty pokazujące znajomość HTML, CSS, JS
+After a fix, I reproduce the original steps and choose where to add regression coverage. For example, I’d check a payment status rule through the API and use an end-to-end test to confirm that the customer sees the correct order status.
 
-## 🎯 Cel
+I build Playwright and Cypress frameworks from scratch, using page objects, fixtures and helpers to keep setup separate from the behavior under test. I also adapt CI pipelines to run these checks.
 
-Stale rozwijam swoje umiejętności jako **Tester automatyzujący**. Interesuję się architekturą testów automatycznych, optymalizacją procesów QA i integracją testów w pipeline’ach CI/CD. Chcę dostarczać wartość poprzez skuteczne testowanie i dbałość o jakość użytkową aplikacji.
+## How I work with AI agents
 
----
+- **Before testing** — I use agents to flag ambiguous acceptance criteria and suggest edge cases. I review the scenarios and prioritize them by risk.
+- **During exploration** — I guide agents through browser and iOS simulator sessions, then verify their findings against the requirements.
+- **After a failure** — I use the evidence to draft reproducible bug reports and review the regression tests agents propose. I’ve also helped design a workflow for AI-assisted fixes in pull requests.
 
-📫 Chcesz się skontaktować? Odezwij się na \[michal.kiedrzyn@gmail.com lub [LinkedIn](https://www.linkedin.com/in/michal-kiedrzyn/)].
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| Automation | Playwright, TypeScript, Cypress, JavaScript |
+| API and data | Postman, Newman, SQL, SQLite, TablePlus |
+| Mobile | Android Studio, Xcode, ADB, simctl, scrcpy |
+| Debugging | Chrome DevTools, Charles Proxy |
+| Version control and CI | Git, GitHub Actions, GitLab CI |
+| AI-assisted testing | Claude Code, ChatGPT, Cursor |
+| Test and issue tracking | Jira, Linear, Qase, TestRail, Xray |
